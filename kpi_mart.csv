@@ -1,0 +1,7 @@
+Pclass,Sex,Toplam_Yolcu,Ortalama_Ucret,Ortalama_Yas,Hayatta_Kalma_Orani,VIP_Segment,Risk_Durumu
+1,female,94,106.13,34.6,0.97,EVET,NORMAL
+1,male,122,67.23,41.3,0.37,EVET,NORMAL
+2,female,76,21.97,28.7,0.92,HAYIR,NORMAL
+2,male,108,19.74,30.7,0.16,HAYIR,YÜKSEK RİSK
+3,female,144,16.12,21.8,0.5,HAYIR,NORMAL
+3,male,347,12.66,26.5,0.14,HAYIR,YÜKSEK RİSK
